@@ -1,13 +1,22 @@
-"""Entry for make.fun bounty "Pitch the 1 kg High-Protein Pizza".
-Entry text (revised v2): One kilo of pizza, 120 grams of protein: chicken breast, low-fat mozzarella and a Greek yogurt dough carry the weight, so it eats like a cheat meal and works like a post-gym dinner, and once you make it you'll never order a sad salad again.
-Limit: Short pitch, one text, kept under 300 characters. No trailing newline is written.
+"""make.fun bounty entry: "Pitch the 1 kg High-Protein Pizza".
+
+Entry (v3): One kilo of pizza with 130 grams of protein: a Greek yogurt crust, chicken breast, and low-fat mozzarella stack up so it tastes like a cheat meal, fuels like a gym dinner, and proves you never have to choose between pizza night and your macros again.
+Limit: one short pitch, kept under 300 characters.
+The entry is written to entry.txt with no trailing newline.
 """
+
 import os
-ENTRY = "One kilo of pizza, 120 grams of protein: chicken breast, low-fat mozzarella and a Greek yogurt dough carry the weight, so it eats like a cheat meal and works like a post-gym dinner, and once you make it you'll never order a sad salad again."
+from pathlib import Path
+
+ENTRY = "One kilo of pizza with 130 grams of protein: a Greek yogurt crust, chicken breast, and low-fat mozzarella stack up so it tastes like a cheat meal, fuels like a gym dinner, and proves you never have to choose between pizza night and your macros again."
+
+
 def main():
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    target = output_dir / "entry.txt"
+    target.write_text(ENTRY, encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
