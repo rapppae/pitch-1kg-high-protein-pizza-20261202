@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "Pitch the 1 kg High-Protein Pizza".
-Entry text (draft v1): This 1 kg pizza packs chicken breast, low-fat mozzarella, Greek yogurt dough and egg whites, so most of the weight is lean protein, not empty crust, and you get a whole pizza that actually fills you up after the gym.
+Entry text (revised v2): One kilo of pizza, 120 grams of protein: chicken breast, low-fat mozzarella and a Greek yogurt dough carry the weight, so it eats like a cheat meal and works like a post-gym dinner, and once you make it you'll never order a sad salad again.
 Limit: Short pitch, one text, kept under 300 characters. No trailing newline is written.
 """
 import os
-ENTRY = "This 1 kg pizza packs chicken breast, low-fat mozzarella, Greek yogurt dough and egg whites, so most of the weight is lean protein, not empty crust, and you get a whole pizza that actually fills you up after the gym."
+ENTRY = "One kilo of pizza, 120 grams of protein: chicken breast, low-fat mozzarella and a Greek yogurt dough carry the weight, so it eats like a cheat meal and works like a post-gym dinner, and once you make it you'll never order a sad salad again."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
