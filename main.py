@@ -1,6 +1,6 @@
 """make.fun bounty entry: "Pitch the 1 kg High-Protein Pizza".
 
-Entry (v3): One kilo of pizza with 130 grams of protein: a Greek yogurt crust, chicken breast, and low-fat mozzarella stack up so it tastes like a cheat meal, fuels like a gym dinner, and proves you never have to choose between pizza night and your macros again.
+Entry (v4): A full kilo of pizza, 130 grams of protein: Greek yogurt dough, chicken breast, and low-fat mozzarella turn pizza night into a post-gym feast, so you get the cheat-meal joy without blowing your macros or your gains.
 Limit: one short pitch, kept under 300 characters.
 The entry is written to entry.txt with no trailing newline.
 """
@@ -8,7 +8,7 @@ The entry is written to entry.txt with no trailing newline.
 import os
 from pathlib import Path
 
-ENTRY = "One kilo of pizza with 130 grams of protein: a Greek yogurt crust, chicken breast, and low-fat mozzarella stack up so it tastes like a cheat meal, fuels like a gym dinner, and proves you never have to choose between pizza night and your macros again."
+ENTRY = "A full kilo of pizza, 130 grams of protein: Greek yogurt dough, chicken breast, and low-fat mozzarella turn pizza night into a post-gym feast, so you get the cheat-meal joy without blowing your macros or your gains."
 
 
 def main():
